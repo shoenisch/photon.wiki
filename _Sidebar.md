@@ -1,7 +1,7 @@
 -   [Home](/vmware/photon-controller/wiki)
 -   [Quick Start Guide](/vmware/photon-controller/wiki/Quick-Start-Guide)
 -   [Download Photon Controller](/vmware/photon-controller/wiki/Download)
--   [Installation and Setup]
+-   Installation and Setup
     -   [Requirements](/vmware/photon-controller/wiki/Installation-Requirements)
     -   [Installing on ESXi](/vmware/photon-controller/wiki/esxi-installation)
     -   [Deployment Template](/vmware/photon-controller/wiki/Deployment-Template)
@@ -9,14 +9,14 @@
     -   [Creating a Sys Admin](/vmware/photon-controller/wiki/Creating-System-Administrator)
     -   [Creating Users and Groups](/vmware/photon-controller/wiki/Creating-Multi-Tenant-Objects)
     -   [Installing on VMware Workstation](/vmware/photon-controller/wiki/Workstation-Installation)
--   [Deploying Clusters]
+-   Deploying Clusters
     -   [Preparing to Deploy Clusters](/vmware/photon-controller/wiki/Preparing-for-Cluster-Deployments)
     -   [Uploading Images](/vmware/photon-controller/wiki/Interacting-with-Photon-Controller)
     -   [Creating a Kubernetes Cluster](/vmware/photon-controller/wiki/Deploy-Kubernetes)
     -   [Creating a Mesos Cluster](/vmware/photon-controller/wiki/Deploy-Mesos)
     -   [Creating a Docker Swarm Cluster](/vmware/photon-controller/wiki/Deploy-Swarm))
     -   [Commands for Managing Clusters](/vmware/photon-controller/wiki/Interacting-with-Clusters)
--   [Administration and Operations]
+-   Administration and Operations
     -   [Understanding Authentication](/vmware/photon-controller/wiki/Authentication)
     -   [Finding the Lightwave Container](/vmware/photon-controller/wiki/Determine-Lightwave-Host)
     -   [Using the Lightwave dir-cli Tool](/vmware/photon-controller/wiki/Using-dir-cli-Tool)
@@ -30,10 +30,10 @@
     -   [Configuring Your Own Load Balancer](/vmware/photon-controller/wiki/Load-Balancer)
     -   [Using the API](/vmware/photon-controller/wiki/API)
     -   [Troubleshooting](/vmware/photon-controller/wiki/Troubleshooting)
--   [Information for Developers]
+-   Information for Developers
     -   [Compiling the CLI Tool](/vmware/photon-controller/wiki/Compiling-Photon-Controller-CLI)
     -   [Installing on Photon OS](/vmware/photon-controller/wiki/RPM-Installation-on-Photon-OS)
--   [References]
+-   References
     -   [FAQ](/vmware/photon-controller/wiki/FAQ)
     -   [Photon OS](https://github.com/vmware/photon)
     -   [Lightwave](https://github.com/vmware/lightwave)
