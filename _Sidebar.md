@@ -1,12 +1,12 @@
--   [Introduction](#introduction)
-    -   [Examining the Packages in the SPECS Directory on
+1. [Introduction](#introduction)
+* [Examining the Packages in the SPECS Directory on
         Github](#examining-the-packages-in-the-specs-directory-on-github)
-    -   [Looking at the Differences Between the Minimal and the Full
+* [Looking at the Differences Between the Minimal and the Full
         Version](#looking-at-the-differences-between-the-minimal-and-the-full-version)
-    -   [The Root Account and the `sudo` and `su`
+* [The Root Account and the `sudo` and `su`
         Commands](#the-root-account-and-the-sudo-and-su-commands)
--   [Quick Start](#quick-start)
-    -   [Obtaining the ISO from Bintray and Creating a Photon OS VM
+1. [Quick Start](#quick-start)
+* [Obtaining the ISO from Bintray and Creating a Photon OS VM
         in VMware
         Workstation](#obtaining-the-iso-from-bintray-and-creating-a-photon-os-vm-in-vmware-workstation)
     -   [Installing the OVA for the Minimal Version in
