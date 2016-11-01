@@ -31,7 +31,7 @@
     -   [Using the API](/vmware/photon-controller/wiki/API)
     -   [Troubleshooting](/vmware/photon-controller/wiki/Troubleshooting)
 -   Information for Developers
-    -   [Compiling the CLI Tool](/vmware/photon-controller/wiki/Compiling-Photon-Controller-CLI)
+    -   [Compiling the CLI Tool](/vmware/photon-controller/wiki/Compiling-Photon-Controller-CLI-Tool)
     -   [Installing on Photon OS](/vmware/photon-controller/wiki/RPM-Installation-on-Photon-OS)
 -   References
     -   [FAQ](/vmware/photon-controller/wiki/FAQ)
