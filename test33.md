@@ -1,1 +1,1 @@
-another test page here now. 
+![](images/photon-logo.png)another test page here now. 
